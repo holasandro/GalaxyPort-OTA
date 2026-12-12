@@ -1,7 +1,6 @@
 {
-  "version": "Beta 6 (BETA 5 REQUIRED FOR UPGRADE)",
-  "versionCode": 8,
-  "url": "https://archive.org/download/galaxy-port-beta-6-sm-p-610-one-ui-8-ota/GalaxyPort-Beta6-SM-P610-OneUI8-OTA.zip",
-  "sha256": "",
-  "changelog": "- Changed the kernel to LongPlus optimized kernel for a smoother experience\n - Fixed SD card recognition issues\n - Added S Pen features\n - More bug fixes"
+  "version": "0.7",
+  "versionCode": 7,
+  "url": "https://github.com/holasandro/GalaxyPort-OTA/releases/download/v0.7/OneUI8-SM-P615-AllPatches-Final.zip",
+  "changelog": "• Current SM-P615 release (P1-P30)\n• Tablet Camera 16 + Photo Editor 3.7.08.22\n• Quick Share, Audio/BT/AAudio, USB/ADB fix\n• Tablet RROs, 240 DPI, HighEnd animations"
 }
