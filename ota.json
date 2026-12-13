@@ -1,6 +1,6 @@
 {
-  "version": "0.8",
-  "versionCode": 8,
-  "url": "https://github.com/holasandro/GalaxyPort-OTA/releases/download/v0.8/OneUI8-SM-P615-v0.8.zip",
-  "changelog": "• Fixed Eye Comfort Shield live warmth slider & adaptive warmth\n• Calls ColorDisplayManager directly (no off/on flicker)\n• Flash in Recovery without wiping /data"
+  "version": "0.9",
+  "versionCode": 9,
+  "url": "https://github.com/holasandro/GalaxyPort-OTA/releases/download/v0.9/OneUI8-SM-P615-v0.9.zip",
+  "changelog": "• Permanently blocks background Play/Mainline APEX updates in services.jar (prevents bootloops)\n• Includes GalaxyPort Updater v2 (choose download folder + Reboot to Recovery)\n• Flash in Recovery without wiping /data"
 }
