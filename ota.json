@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "versionCode": 11,
-  "url": "https://github.com/holasandro/GalaxyPort-OTA/releases/download/v1.1/OneUI8-SM-P615-v1.1.zip",
-  "changelog": "• Fixes USB File Transfer (MTP) & USB ADB (clean configfs=1, fixes greyed-out Transferring files & UsbFfs loop)\n• Cumulative: includes v1.0 (native RAM Plus 2/4 GB + bloat cleanup), v0.9 (APEX bootloop block + Updater v2), and v0.8 (EyeComfortBridge)\n• Flash in Recovery without wiping /data"
+  "version": "1.2",
+  "versionCode": 12,
+  "url": "https://github.com/holasandro/GalaxyPort-OTA/releases/download/v1.2/OneUI8-SM-P615-v1.2.zip",
+  "changelog": "• Fixed Eye Comfort Shield live warmth slider (2600K–5800K direct RGB curve + instant Settings.Secure sync)\n• Re-enabled system & Quick Panel blur (plus lockscreen bouncer & power menu blur)\n• Enabled Extra dim toggle (NIGHT_DIM=1 + Quick Panel tile)\n• Ported official Tab S9 One UI 8.5 flagship wallpapers natively into Wallpaper and style\n• Preserves LowEnd launcher animations\n• Cumulative: includes v1.1 (USB MTP/ADB fix), v1.0 (native RAM Plus 2/4 GB + bloat cleanup), v0.9 (APEX bootloop block + Updater v2), and v0.8 (EyeComfortBridge)\n• Flash in Recovery without wiping /data"
 }
