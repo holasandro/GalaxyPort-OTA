@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "versionCode": 10,
-  "url": "https://github.com/holasandro/GalaxyPort-OTA/releases/download/v1.0/OneUI8-SM-P615-v1.0.zip",
-  "changelog": "• Enables native RAM Plus (2 GB / 4 GB) in Device Care\n• Removes My Galaxy & disables unused phone/IMS/email background services (keeps Samsung Messages)\n• Cumulative: includes v0.9 APEX bootloop block + GalaxyPort Updater v2\n• Flash in Recovery without wiping /data"
+  "version": "1.1",
+  "versionCode": 11,
+  "url": "https://github.com/holasandro/GalaxyPort-OTA/releases/download/v1.1/OneUI8-SM-P615-v1.1.zip",
+  "changelog": "• Fixes USB File Transfer (MTP) & USB ADB (clean configfs=1, fixes greyed-out Transferring files & UsbFfs loop)\n• Cumulative: includes v1.0 (native RAM Plus 2/4 GB + bloat cleanup), v0.9 (APEX bootloop block + Updater v2), and v0.8 (EyeComfortBridge)\n• Flash in Recovery without wiping /data"
 }
